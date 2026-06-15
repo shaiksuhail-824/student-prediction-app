@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+scikit-learn==1.9.0
+numpy
+pydantic
+streamlit
+requests
